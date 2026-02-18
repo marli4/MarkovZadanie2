@@ -5,5 +5,17 @@ public enum CarType {
     SUV,
     ELECTRIC,
     BUS,
-    OTHER
+    OTHER;
+
+    public static CarType fromString(String str){
+        if(str == null){
+            return OTHER;
+        }
+        try{
+            return CarType.valueOf(str);
+        }
+        catch(Exception e){
+            return OTHER;
+        }
+    }
 }
